@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const tam = { google: [1200, 900], feed: [1080, 1350], story: [1080, 1920] };
 const artes = [
   ['arte.html', '31-12', ['google', 'feed', 'story']],
-  ['perucas.html', 'perucas-vem-ai', ['feed', 'story']],
+  ['perucas-foto.html', 'perucas-foto', ['feed', 'story']],
 ];
 
 (async () => {

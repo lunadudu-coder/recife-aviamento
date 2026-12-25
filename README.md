@@ -2,7 +2,7 @@
 
 Artes de divulgação da Recife Aviamentos & Armarinho.
 
-- `artes/`: imagens prontas (31/12 e "Vem aí: perucas coloridas")
+- `artes/`: imagens prontas (31/12 e perucas coloridas para o Carnaval)
 - `fonte/`: código e logo usados para gerar as imagens
 
 Para gerar de novo (precisa do Node.js e do Playwright com Chromium):
