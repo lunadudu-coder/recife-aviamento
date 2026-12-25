@@ -1,0 +1,6 @@
+{
+  "name": "artes-recife-aviamentos",
+  "private": true,
+  "scripts": { "gerar": "node gerar.js" },
+  "dependencies": { "@fontsource/outfit": "^5.0.0" }
+}

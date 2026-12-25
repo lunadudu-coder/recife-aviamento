@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:O;font-weight:500;src:url(node_modules/@fontsource/outfit/files/outfit-latin-500-normal.woff2)}
+@font-face{font-family:O;font-weight:700;src:url(node_modules/@fontsource/outfit/files/outfit-latin-700-normal.woff2)}
+@font-face{font-family:O;font-weight:900;src:url(node_modules/@fontsource/outfit/files/outfit-latin-900-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:var(--w);height:var(--h);background:#FDF1E1;color:#0A1630;font-family:O;position:relative;overflow:hidden}
+svg#b{position:absolute;inset:0;width:100%;height:100%}
+main{position:absolute;left:var(--p);top:var(--t);bottom:var(--bt);width:var(--mw);display:flex;flex-direction:column;justify-content:space-between}
+.l{width:calc(var(--u)*var(--lg));margin:calc(var(--u)*-1.5) 0 0 calc(var(--u)*-1);display:block}.m{font-weight:900;font-size:calc(var(--u)*3.7);line-height:1.02}
+.q{color:#07747E;font-weight:700;font-size:calc(var(--u)*4.7);line-height:1.12;text-wrap:balance}
+.d{font-weight:900;font-size:calc(var(--u)*24);line-height:.8;letter-spacing:-.01em;color:#F26400;margin:calc(var(--u)*3) 0 calc(var(--u)*3.4) calc(var(--u)*-1)}
+.h{color:#07747E;font-weight:900;font-size:calc(var(--u)*7.1);line-height:1.02;white-space:nowrap}
+.i{font-weight:500;font-size:calc(var(--u)*3.8);line-height:1.3;margin-top:calc(var(--u)*2.4)}
+.z{display:inline-block;background:#F8B639;color:#0A1630;border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*1.7) calc(var(--u)*2.6);font-weight:900;font-size:calc(var(--u)*4.5);line-height:1.1}
+.z small{display:block;font-weight:500;font-size:calc(var(--u)*2.9);margin-bottom:.15em}
+.a{font-weight:700;font-size:calc(var(--u)*3.3);margin-top:calc(var(--u)*2)}
+</style><body><div style="position:absolute;left:0;right:0;bottom:0;height:calc(var(--u)*2.2);background:linear-gradient(90deg,#07747E 0 34%,#F26400 34% 67%,#F8B639 67%)"></div><svg id=b></svg><main><img class=l src=logo.png>
+<div><div class=q>Deixou o visual do Réveillon para a última hora?</div><div class=d>31/12</div><div class=h>Aberto das 8h30 às 14h</div><div class=i>Perucas, jumbo, cabelos para tranças<br>e apliques, e aviamentos.</div></div>
+<div><div class=z><small>Reserve no WhatsApp e passe para buscar</small>(81) 3038-6967</div><div class=a>Rua de Santa Rita, 101, São José</div></div></main>
+<script>
+const F={google:[1200,900,7.9,60,46,56,840,[.765,.845,.925],[.58,.76,.45],34],feed:[1080,1350,10.4,72,76,76,936,[.70,.80,.90],[.165,.265,.13],38],story:[1080,1920,10.6,72,250,300,936,[.70,.80,.90],[.27,.34,.23],38]};
+const f=F[new URLSearchParams(location.search).get('f')],[W,H,u,p,t,bt,mw,xs,ls,r]=f,s=document.body.style;s.setProperty('--lg',{google:20,feed:25,story:27}[new URLSearchParams(location.search).get('f')]);
+for(const[k,v]of Object.entries({w:W+'px',h:H+'px',u:u+'px',p:p+'px',t:t+'px',bt:bt+'px',mw:mw+'px'}))s.setProperty('--'+k,v);
+const g=document.getElementById('b');g.setAttribute('viewBox',`0 0 ${W} ${H}`);let o='';
+xs.forEach((x,i)=>{const X=x*W,L=ls[i]*H,st=r*1.05;let n=0;
+for(let y=-st;y<L;y+=st,n++){const d=n%2?1:-1,c=X+d*r*.42;
+o+=`<g transform="translate(${c} ${y}) rotate(${d*32})"><ellipse rx="${r*.62}" ry="${r*1.12}" fill="#15131F" stroke="#FDF1E1" stroke-width="2.5"/>`;
+for(const k of[-.28,0,.28])o+=`<path d="M${k*r} ${-r*.8}Q${k*r*1.7} 0 ${k*r} ${r*.8}" fill="none" stroke="#6d6478" stroke-width="2"/>`;o+='</g>';}
+const e=L+r*.35;for(let k=0;k<3;k++)o+=`<rect x="${X-r*.55}" y="${e+k*r*.62}" width="${r*1.1}" height="${r*.54}" rx="${r*.2}" fill="${['#F26400','#F8B639','#07747E'][k]}"/>`;
+for(const k of[-.35,-.12,.12,.35])o+=`<path d="M${X+k*r*.8} ${e+r*1.86}q${k*r} ${r*.8} ${k*r*.5} ${r*1.7}" fill="none" stroke="#15131F" stroke-width="${r*.2}" stroke-linecap="round"/>`;});
+g.innerHTML=o;</script>
